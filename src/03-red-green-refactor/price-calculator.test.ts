@@ -47,8 +47,3 @@ describe("calculatePrice", () => {
     expect(calculatePrice(0, "student")).toBe(0);
   });
 });
-
-// Refactor note:
-// After the tests are green, we extracted SENIOR_DISCOUNT and STUDENT_DISCOUNT
-// as named constants in price-calculator.ts.
-// The tests didn't change — they still pass. That's the power of TDD.

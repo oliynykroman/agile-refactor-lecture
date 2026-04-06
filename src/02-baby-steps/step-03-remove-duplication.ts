@@ -29,12 +29,3 @@ export function processOrder(order: {
   const discount = calculateDiscount(subtotal, order.customerType);
   return subtotal - discount;
 }
-
-// ✅ What changed: manual loop replaced with reduce, magic numbers named
-// ✅ Behavior is identical across all 3 steps
-// ✅ Result: clean, short, testable code — fits the Definition of Done
-//
-// Summary of baby steps:
-// Step 1: rename    → readability improved
-// Step 2: extract   → discount logic is isolated
-// Step 3: reduce    → duplication removed, constants named

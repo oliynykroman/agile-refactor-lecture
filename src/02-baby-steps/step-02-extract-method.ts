@@ -25,7 +25,3 @@ export function processOrder(order: {
   const finalTotal = subtotal - discount;
   return finalTotal;
 }
-
-// ✅ What changed: extracted calculateDiscount() — behavior is identical
-// ✅ Now discount logic exists in exactly one place and is independently testable
-// ⏭️  Next step: see step-03-remove-duplication.ts

@@ -72,5 +72,3 @@
 - **TypeScript compiler** — enforces types, catches undefined variables
 - **Husky + lint-staged** — runs checks before every `git commit`
 - **GitHub Actions CI** — blocks PRs if checks fail
-
-> **Lecture note:** Show students how a single `.eslintrc.json` file, combined with a CI pipeline, acts as an automated code reviewer that enforces the team's Definition of Done for every PR.

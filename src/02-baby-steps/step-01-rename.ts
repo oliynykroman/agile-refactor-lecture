@@ -27,6 +27,3 @@ export function processOrder(order: {
   const finalTotal = subtotal - discount;
   return finalTotal;
 }
-
-// ✅ What changed: names only — behavior is identical
-// ⏭️  Next step: see step-02-extract-method.ts

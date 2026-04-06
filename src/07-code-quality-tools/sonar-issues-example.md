@@ -109,7 +109,3 @@
 > - ❌ `any` type (fails: "Does code use proper TypeScript types?")
 >
 > All of these issues also appear in the simulated Sonar report in `docs/sonar-sample-report.md`.
-
----
-
-> **Lecture note:** Show students how these issues map directly to the PR checklist and the Definition of Done. Static analysis automates what reviewers would catch manually — making quality checks faster and more consistent across the team.

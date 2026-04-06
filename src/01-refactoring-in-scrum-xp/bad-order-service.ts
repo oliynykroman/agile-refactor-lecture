@@ -43,9 +43,3 @@ export function proc(o: {
 
   return fin;
 }
-
-// Problem 1: 'proc' does not communicate intent — what does it process?
-// Problem 2: 't', 'disc', 'fin', 'i', 'o' are cryptic names
-// Problem 3: discount logic is duplicated in other files too (see messy-code.ts)
-// Problem 4: email sending, logging, and order calculation are all in one function
-// Problem 5: magic numbers (0.2, 0.1, 500, 20) have no explanation

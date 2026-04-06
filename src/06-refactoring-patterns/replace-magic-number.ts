@@ -52,8 +52,3 @@ export function calculateShipping(weight: number, distance: number): number {
 
   return cost;
 }
-
-// ✅ Every number now has a name that explains its purpose
-// ✅ To change any rule (e.g. surcharge rate), change exactly one constant
-// ✅ Error messages use constants, so they stay consistent
-// ✅ Code reads like a business rule, not a formula

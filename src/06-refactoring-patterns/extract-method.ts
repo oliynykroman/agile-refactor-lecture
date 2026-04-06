@@ -66,7 +66,3 @@ export function printInvoiceAfter(order: {
   const total = printItems(order.items);
   printFooter(total);
 }
-
-// ✅ Each extracted function has one clear purpose
-// ✅ The main function now reads like a high-level description of the process
-// ✅ Each helper can be tested and reused independently
