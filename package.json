@@ -1,0 +1,26 @@
+{
+  "name": "agile-code-quality-demo",
+  "version": "1.0.0",
+  "description": "Lecture demo repository for Agile code quality, refactoring, TDD, and architecture in TypeScript",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "check": "tsc --noEmit",
+    "start": "tsx src/10-mvc/app.ts",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "tsx": "^4.7.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.12.7"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/*.test.ts"
+    ]
+  }
+}
