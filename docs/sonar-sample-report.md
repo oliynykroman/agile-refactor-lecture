@@ -91,7 +91,3 @@
 4. **Name variables clearly** — replace single-character names (`x`, `d`, `tmp`) with intention-revealing names.
 5. **Replace magic numbers** — constants like `0.1` and `500` should be named (e.g., `DISCOUNT_RATE`, `FREE_SHIPPING_THRESHOLD`).
 6. **Increase test coverage** — target at least 80% to support safe refactoring in future sprints.
-
----
-
-> **Note for lecturers:** This simulated report mirrors what real SonarQube or SonarCloud reports look like. It shows how static analysis tools identify code smells, duplication, complexity, and maintainability issues — connecting automated tooling to the team's Definition of Done and PR review process.

@@ -48,5 +48,3 @@ All items must be checked before a story can be moved to "Done" on the board.
 - [ ] Code is ready to ship to production without further changes
 
 ---
-
-> **Note for lecturers:** This DoD connects to XP practices (TDD, refactoring, pair programming) and to Scrum's sprint review readiness. A team's DoD is a living agreement — it grows as the team matures.

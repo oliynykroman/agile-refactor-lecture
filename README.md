@@ -1,12 +1,10 @@
 # Agile Code Quality Demo
 
-> A TypeScript lecture repository for university students studying Agile development practices, refactoring, TDD, code quality tools, modularity, and architecture.
-
 ---
 
 ## Purpose
 
-This repository supports a university lecture on **Agile-oriented code quality and architecture**. It contains small, readable TypeScript examples that demonstrate:
+This repository supports the lecture on **Agile-oriented code quality and architecture**. It contains small, readable TypeScript examples that demonstrate:
 
 - How refactoring fits into team-based Agile development
 - Why clean code is a continuous process, not a one-time action
@@ -22,18 +20,18 @@ This repository supports a university lecture on **Agile-oriented code quality a
 
 ## 📋 Lecture Map
 
-| Slide | Topic | Folder |
-|-------|-------|--------|
-| Slide 5 | Refactoring in Agile Teams (Scrum/XP) | `src/01-refactoring-in-scrum-xp/` |
-| Slide 6 | Safe Incremental Changes (Baby Steps) | `src/02-baby-steps/` |
-| Slide 7 | TDD and Red → Green → Refactor | `src/03-red-green-refactor/` |
-| Slide 8 | Boy Scout Rule | `src/04-boy-scout-rule/` |
-| Slide 9 | Legacy Replacement (Strangler Pattern) | `src/05-strangler-pattern/` |
-| Slide 10 | Common Refactoring Patterns | `src/06-refactoring-patterns/` |
-| Slide 11 | Code Quality Tools | `src/07-code-quality-tools/` |
-| Slide 12 | Modularity and Separation of Concerns | `src/08-modularity-soc/` |
-| Slide 13 | Layered Architecture | `src/09-layered-architecture/` |
-| Slide 14 | MVC Pattern | `src/10-mvc/` |
+|  Topic | Folder |
+|-------|--------|
+|  Refactoring in Agile Teams (Scrum/XP) | `src/01-refactoring-in-scrum-xp/` |
+|  Safe Incremental Changes (Baby Steps) | `src/02-baby-steps/` |
+|  TDD and Red → Green → Refactor | `src/03-red-green-refactor/` |
+|  Boy Scout Rule | `src/04-boy-scout-rule/` |
+|  Legacy Replacement (Strangler Pattern) | `src/05-strangler-pattern/` |
+|  Common Refactoring Patterns | `src/06-refactoring-patterns/` |
+|  Code Quality Tools | `src/07-code-quality-tools/` |
+|  Modularity and Separation of Concerns | `src/08-modularity-soc/` |
+|  Layered Architecture | `src/09-layered-architecture/` |
+|  MVC Pattern | `src/10-mvc/` |
 
 ---
 
@@ -128,29 +126,6 @@ npm start
 
 ```bash
 npm test
-```
-
----
-
-## 🖥️ Using in Lectures
-
-This repository is designed to be used in three ways:
-
-### 1. GitHub (in browser)
-Open [github.com](https://github.com) and browse files directly.
-Use the file tree to navigate between examples.
-
-### 2. github.dev or vscode.dev (zero install)
-Press `.` on any GitHub repository page to open it in **github.dev** — a full VS Code experience in the browser.
-Students can browse, read, and follow along with no setup required.
-
-### 3. Local VS Code
-Clone the repository and open it locally:
-```bash
-git clone https://github.com/oliynykroman/agile-refactoring-and-architecture-demo.git
-cd agile-refactoring-and-architecture-demo
-npm install
-code .
 ```
 
 ---

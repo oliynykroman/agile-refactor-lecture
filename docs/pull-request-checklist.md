@@ -50,12 +50,3 @@
 - [ ] Does the change violate any established architectural decisions?
 
 ---
-
-## ✏️ Reviewer Notes
-
-> Use this section to record any discussion points during the review.  
-> Constructive feedback helps the team grow and improves the codebase over time.
-
----
-
-> **Note for lecturers:** This checklist can be attached to a PR template in GitHub. It reinforces quality standards as a team habit, not a one-person effort. It directly supports the Definition of Done and reflects XP practices like shared code ownership.
